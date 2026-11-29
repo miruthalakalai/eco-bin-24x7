@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 440" fill="none">
+  <defs>
+    <linearGradient id="bgAura" x1="230" y1="30" x2="230" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCFCE7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F0FDF4" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="binBody" x1="145" y1="120" x2="315" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="binLid" x1="130" y1="88" x2="330" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="fillGreen" x1="230" y1="205" x2="230" y2="355" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#16A34A" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="softShadow" x="70" y="340" width="320" height="70" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- Soft backdrop circle -->
+  <circle cx="230" cy="220" r="175" fill="url(#bgAura)"/>
+  <circle cx="230" cy="220" r="145" stroke="#BBF7D0" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- Floor shadow -->
+  <ellipse cx="230" cy="375" rx="95" ry="16" fill="#0F172A" fill-opacity="0.12" filter="url(#softShadow)"/>
+
+  <!-- Bin main body -->
+  <path d="M148 126 H312 L298 354 C297 365 288 372 277 372 H183 C172 372 163 365 162 354 L148 126 Z" fill="url(#binBody)" stroke="#CBD5E1" stroke-width="2.5"/>
+
+  <!-- Inner cutaway fill window showing ultrasonic measurement -->
+  <rect x="172" y="156" width="116" height="196" rx="14" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Ultrasonic beam waves inside bin -->
+  <path d="M214 176 Q230 186 246 176" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <path d="M204 192 Q230 205 256 192" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.55"/>
+  <path d="M196 208 Q230 223 264 208" stroke="#16A34A" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.3"/>
+
+  <!-- Waste fill level bar (approx 68% visual) -->
+  <path d="M174 232 Q202 224 230 232 T286 232 V338 C286 345 280 350 273 350 H187 C180 350 174 345 174 338 Z" fill="url(#fillGreen)"/>
+  <line x1="176" y1="232" x2="284" y2="232" stroke="#15803D" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <!-- Lid & HC-SR04 Ultrasonic Sensor Strip -->
+  <rect x="134" y="102" width="192" height="28" rx="12" fill="url(#binLid)"/>
+  <path d="M162 102 C162 84 298 84 298 102" fill="#334155"/>
+  <!-- Glowing status LED -->
+  <rect x="195" y="112" width="70" height="6" rx="3" fill="#22C55E"/>
+
+  <!-- Dual HC-SR04 Sensor Eyes under lid -->
+  <circle cx="215" cy="144" r="9" fill="#334155" stroke="#94A3B8" stroke-width="2"/>
+  <circle cx="215" cy="144" r="4" fill="#0F172A"/>
+  <circle cx="245" cy="144" r="9" fill="#334155" stroke="#94A3B8" stroke-width="2"/>
+  <circle cx="245" cy="144" r="4" fill="#0F172A"/>
+
+  <!-- Level ticks on window -->
+  <line x1="274" y1="185" x2="283" y2="185" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="274" y1="225" x2="283" y2="225" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="274" y1="265" x2="283" y2="265" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.7"/>
+  <line x1="274" y1="305" x2="283" y2="305" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.7"/>
+
+  <!-- Eco leaf emblem on front -->
+  <circle cx="230" cy="296" r="22" fill="#FFFFFF" fill-opacity="0.92"/>
+  <path d="M222 304 C222 290 232 282 242 282 C242 294 235 304 222 304 Z" fill="#16A34A"/>
+  <path d="M222 304 L235 290" stroke="#DCFCE7" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Floating Wi-Fi / IoT badge top right -->
+  <g transform="translate(302, 54)">
+    <rect x="0" y="0" width="112" height="58" rx="14" fill="#FFFFFF" stroke="#DCFCE7" stroke-width="2"/>
+    <circle cx="24" cy="29" r="12" fill="#DCFCE7"/>
+    <path d="M18 31 A8 8 0 0 1 30 31" stroke="#16A34A" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M21 34 A4 4 0 0 1 27 34" stroke="#16A34A" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <circle cx="24" cy="36" r="1.5" fill="#16A34A"/>
+    <text x="44" y="25" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0F172A">HC-SR04</text>
+    <text x="44" y="41" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#16A34A">LIVE DEMO</text>
+  </g>
+
+  <!-- Floating Distance pill bottom left -->
+  <g transform="translate(36, 254)">
+    <rect x="0" y="0" width="124" height="54" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <circle cx="22" cy="27" r="7" fill="#16A34A"/>
+    <text x="38" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64748B">Distance</text>
+    <text x="38" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#0F172A">14 cm • 65%</text>
+  </g>
+</svg>
