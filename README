@@ -142,8 +142,8 @@ EcoBin currently runs in **DEMO MODE** with sample sensor readings stored in bro
 
 ###Open Directly
 
-1. Download or clone the repository.
-2. Extract `ecobin.zip`.
+1. Download
+2. Extract `ecobin`.
 3. Open the project folder.
 4. Open `index.html` in your browser.
 
