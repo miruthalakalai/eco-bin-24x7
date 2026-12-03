@@ -4,7 +4,6 @@
 
 EcoBin is an IoT-based smart dustbin monitoring web application designed for ultrasonic sensor (HC-SR04) waste-level tracking, automated alerts, and collection staff coordination.
 
----
 
 ## Demo Mode Notice
 
