@@ -177,6 +177,12 @@ ecobin/
 3. Open the project folder.
 4. Open `index.html` in your browser.
 
+## 🚀 Live Demo
+
+**Explore the FarmConnect Website:**
+
+👉https://trashbin-24x7.netlify.app/ 
+
 ## 🔥 Firebase Integration Setup
 
 To enable live Firebase functionality:
